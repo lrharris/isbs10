@@ -48,3 +48,6 @@ rsconnect/
 /.quarto/
 **/*.quarto_ipynb
 
+
+# External data
+shiny_app/data/external-data/

@@ -1,24 +1,79 @@
 ---
 title: "Workshop preparation"
+toc: false
+page-layout: full
 ---
 
 ## Online biodiversity repository
 
 The **biodiversity workshop** requires some preparation ahead of the symposium. Completing this work in advance will allow us to focus our time during the workshop on reviewing the data we have collated and planning the related publication.
 
-The intent is to establish an **online repository of species distributions and richness**, summarised as **species presence at an ecoregion level**. We can then all use this as a living online reference, and as the basis for (1) a paper on global beach biodiversity (discussed at the conference), (2) iNaturalist project(s), and (3) species red listing. We can also use the planned online tools (interactive maps, filterable tables) to promote beaches as diverse ecosystems.
+The intent is to establish an **online repository of species distributions and richness**, summarised as **species presence at an ecoregion level**. We can then all use this as a living online reference, and as the basis for (1) a paper on global beach biodiversity (discussed at the conference), (2) iNaturalist project(s), and (3) species red listing. We can also use the planned online tools (interactive maps, filterable tables - examples below) to promote beaches as diverse ecosystems.
 
 Please add as many records as you can to the Excel spreadsheet. Start by focusing on regions you are familiar with. After that, look for gaps in coverage, search for papers and reports, verified/correct iNaturalist records, and verified/correct gbif records, and record species presence in the various ecoregions.
 
 [Request access to edit the dataset](https://form.jotform.com/262052462687057){.btn .btn-secondary target="_blank" rel="noopener noreferrer"}
 
+### Interactive geographic search
+
+Click on an ecoregion for a summary of the number of species that are present in that ecoregion. You can also use the buttons to display species distributions at an ecoregion level, and display species richness overall or by various taxonomic groups.
+
+<iframe src="https://01a2413b-1904-3a64-283d-e6e50a7f4028.share.connect.posit.cloud/" width="100%" height="550px" style="border:none;">
+
+</iframe>
+
+### Interactive data search
+
+Use the search bar and column filters to search the table interactively to determine which taxa are present in which ecoregions around the world.
+
+```{r data-search}
+#| message: false
+#| warning: false
+#| echo: false
+
+library(DT)
+library(tidyverse)
+library(here)
+
+spp <- read_csv(here("shiny_app/data/species_ecoregions.csv")) 
+spp$ecoregion_id <- as.character(spp$ecoregion_id)
+
+spp <- spp %>% 
+  select(ecoregion_id, 
+         ecoregion_name, 
+         taxonomic_group,
+         species) %>% 
+  arrange(ecoregion_id, taxonomic_group, species)
+
+bdt <- spp %>%
+  datatable(
+    rownames = FALSE,
+    colnames = c(
+      "EcoID",
+      "Ecoregion",
+      "Group",
+      "Species"
+    ),
+    filter = "top",
+    options = list(
+      dom = "lfrtip",
+      pageLength = 25,
+      lengthMenu = list(
+        c(10, 25, 50, 100, -1),
+        c("10", "25", "50", "100", "All")
+      )
+    )
+  )
+bdt
+```
+
 ## iNaturalist project
 
 The data from iNaturalist are exceptionally valuable for red listing and species distribution modelling, and this platform is an excellent way to use citizen science to detect species range shifts. A project for macrofauna has been started for our scientific community: [Sandy Beach Invertebrates (Global)](https://www.inaturalist.org/projects/sandy-beach-invertebrates-global){target="_blank"}. The species list is not comprehensive - yet; it is a starting point.
 
-Although this is helpful but not essential for the symposium workshop, you’re encouraged to join and promote iNaturalist, contribute records, and work through taxa of interest in our project to check they have been identified correctly.
+Although this is helpful but not essential for the symposium workshop, you’re encouraged to join and promote iNaturalist, contribute records, and work through taxa of interest in our project to check they have been identified correctly. (Hint: verified iNaturalist records can be the basis for species records per ecoregion for the global dataset above).
 
-Species will be added to this project based on the species list created in the Excel spreadsheet. (The intent is to expand the scope of our iNaturalist projects to include other taxa as well, like foredune plants, shorebirds, etc. We can discuss this at ISBS10.)
+Species will be added to this project based on the species list created in the above dataset. (The intent is to expand the scope of our iNaturalist projects over time to include other taxa as well, like foredune plants, shorebirds, etc. We can discuss this at ISBS10.)
 
 ::: inat-widget
 ![](imgs/inat_logo.png){width="165"}
