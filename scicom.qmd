@@ -1,0 +1,178 @@
+---
+title: "Scientific committee"
+format:
+  html:
+    page-layout: full
+---
+
+:::::::::::: grid
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_campbell.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Eileen Campbell {.mt-0 .mb-1}
+
+Nelson Mandela University, Gqeberha, South Africa
+
+Prof. Campbell specializes in coastal botany. She focuses on surf zone phytoplankton and beach microphytobenthos, with special interest in surf diatoms, and the role these microalgae play in enhancing the productivity of sandy shores.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_corte.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 8px; margin-top: 5px;"}
+### Guilherme Corte {.mt-0 .mb-1}
+
+Texas A&M University, Galveston Campus, USA
+
+Dr. Corte investigates how human activities and environmental change shape biodiversity patterns and population dynamics on beaches. Through collaborative science, he aims to advance sandy beach research and long-term monitoring.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_defeo.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Omar Defeo {.mt-0 .mb-1}
+
+Facultad de Ciencias, Universidad de la República, Uruguay
+
+Prof. Defeo specializes in sandy beach ecology. He integrates ecological, socioeconomic and governance dimensions to understand how beach ecosystems respond to human pressures and climate change.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_dugan.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Jenny Dugan {.mt-0 .mb-1}
+
+Marine Science Institute, University of California, Santa Barbara, USA
+
+Dr Dugan is a coastal marine ecologist with strong interests in food web, community and population dynamics in sandy beach ecosystems spanning taxa from macroinvertebrates to surf zone fish and shorebirds.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_emery.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Kyle Emery {.mt-0 .mb-1}
+
+University of California, Santa Barbara, USA
+
+Dr Emery specializes in beach and coastal dune ecology, kelp forests, and spatial ecology, with special interest in biodiversity, subsidies, long-term ecosystem dynamics, and utilizing multi-method approaches to understand beach ecology.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_fanini.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Lucia Fanini {.mt-0 .mb-1}
+
+DiSTeBA, University of Salento, Lecce, Italy
+
+Starting from a background in ethology, Prof. Fanini works on sandy beach ecology with a research focus on biodiversity and the organisms' traits. She is also interested in beaches as social ecological systems, and in science communication.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_harris.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Linda Harris {.mt-0 .mb-1}
+
+Nelson Mandela University, Gqeberha, South Africa
+
+Prof. Harris specializes in sandy beach ecology, biodiversity assessment, and spatial prioritization. She is interested in beach biodiversity patterns, conservation, and management, and enjoys working at the science-policy interface.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_macher.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Jan Macher {.mt-0 .mb-1}
+
+Naturalis Biodiversity Center & Leiden University, Netherlands
+
+Prof. Macher's research focuses on sandy beach and coastal biodiversity. He has particular interest in meiofaunal communities and community ecology, and how they respond to environmental gradients and human pressures.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_rodil.png){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Iván Franco Rodil {.mt-0 .mb-1}
+
+University of Cádiz, Puerto Real Campus, Spain
+
+Prof. Rodil specializes in biodiversity and ecosystem functioning, sandy beach ecology, and spatial subsidies. He has a particular research interest in beach wrack and its biodiversity, and wrack management strategies.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_sassa.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Shinji Sassa {.mt-0 .mb-1}
+
+National Institute of Maritime, Port and Aviation Technology, Japan
+
+Prof. Sassa is a specialist in the role of geophysical environment in sandy beach ecology and hydro-geodynamics based coastal disaster prevention, mitigation, conservation and management.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_waska.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Hannelore Waska {.mt-0 .mb-1}
+
+Carl von Ossietzky Universität Oldenburg, Germany
+
+Dr Waska's research focuses on the biogeochemistry of dissolved organic matter in coastal ecosystems and at ecohydrological interfaces, for example between ground- and surface water, or the ocean and the atmosphere.
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6 .g-col-lg-3}
+:::: card
+![](imgs/scicom_zalmon.jpg){style="margin-bottom: 0;"}
+
+::: {style="padding-left: 10px; padding-right: 10px; margin-top: 5px;"}
+### Ilana R. Zalmon {.mt-0 .mb-1}
+
+University of North Rio de Janeiro, Brazil
+
+Prof. Zalmon focuses on marine community ecology of artificial/experimental and natural habitats, including beaches, rocky shores and artificial reefs. Her main purpose is management and conservation of marine biodiversity. 
+:::
+::::
+:::::
+
+::::::::::::
