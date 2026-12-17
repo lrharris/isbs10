@@ -4,13 +4,6 @@ toc: false
 page-layout: full
 ---
 
-```{=html}
-<style>
-  #quarto-sidebar, .quarto-sidebar-toggle, .quarto-secondary-nav { display: none !important; }
-  #review-app { z-index: 1000; }
-</style>
-```
-
 ## Online biodiversity repository
 
 The **biodiversity workshop** requires some preparation ahead of the symposium. Completing this work in advance will allow us to focus our time during the workshop on reviewing the data we have collated and planning the related publication.
@@ -19,7 +12,7 @@ The intent is to establish an **online repository of species distributions and r
 
 <button onclick="document.getElementById('review-app').requestFullscreen()">View full screen</button>
 
-<iframe id="review-app" src="https://01a260cf-3caa-0cec-7140-45a118ab3dc6.share.connect.posit.cloud/" width="100%" height="800" allowfullscreen></iframe>
+<iframe id="review-app" src="https://01a260cf-3caa-0cec-7140-45a118ab3dc6.share.connect.posit.cloud/" width="100%" height="600" allowfullscreen></iframe>
 
 ## iNaturalist project
 
